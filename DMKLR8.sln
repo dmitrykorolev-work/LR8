@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.33328.57
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DMKLR8", "DMKLR8\DMKLR8.csproj", "{21B16C89-1C5C-4F98-8A3E-02CF09C8BE55}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{21B16C89-1C5C-4F98-8A3E-02CF09C8BE55}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{21B16C89-1C5C-4F98-8A3E-02CF09C8BE55}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{21B16C89-1C5C-4F98-8A3E-02CF09C8BE55}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{21B16C89-1C5C-4F98-8A3E-02CF09C8BE55}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {CBD760E2-99C3-4F57-B788-94C0A30AEA74}
+	EndGlobalSection
+EndGlobal
